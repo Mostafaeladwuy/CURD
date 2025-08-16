@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/master.css">
+    <title>Project Js</title>
+</head>
+<body>
+    <div class="curds">
+        <div class="head">
+            <h1>curd</h1>
+            <p>product management system</p>
+        </div>
+        <div class="inbuts">
+            <input type="text" placeholder="title" id="title">
+            <div class="inbuttitile">
+                <input onkeyup="satPrice()"  type="number" placeholder="price" id="price">
+                <input onkeyup="satPrice()"  type="number" placeholder="taxes" id="taxes">
+                <input onkeyup="satPrice()"  type="number" placeholder="ads" id="ads">
+                <input onkeyup="satPrice()"  type="number" placeholder="discount" id="discount">
+                <small id="total"></small>
+            </div>
+            <input type="number" placeholder="count" id="count">
+            <input type="text" placeholder="category" id="category">
+            <button id="submit">Create</button>
+        </div>
+        <div class="outputs">
+            <div class="butonsearch">
+                 <input type="text" placeholder="search" id="search">
+                 <div class="btnsearch">
+                    <button onclick="setsearch(this.id)" id="searchtitle">Search By Title</button>
+                    <button onclick="setsearch(this.id)" id="searchcategory">Search By Category</button>
+                 </div>
+            </div>
+            <div id="daletAll">
+
+            </div>
+            <table>
+                <tr>
+                    <th>id</th>
+                    <th>title</th>
+                    <th>price</th>
+                    <th>taxes</th>
+                    <th>ads</th>
+                    <th>discount</th>
+                    <th>total</th>
+                    <th>category</th>
+                    <th>update</th>
+                    <th onclick="">delete</th>
+                </tr>
+                <tbody id="tbody">
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="js/master.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #222;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.curds {
+    width: 80%;
+    margin: auto;
+}
+.head {
+    text-align: center;
+    text-transform: uppercase;
+    margin: 10px 0;
+}
+input {
+    width: 100%;
+    height: 30px;
+    background-color: #111;
+    color: white;
+    padding: 4px;
+    margin: 8px 0;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    transition: all 0.5s;
+}
+input:focus {
+    background-color: #000;
+    transform: scale(1.1);
+}
+.inbuttitile input{
+    width: 20%;
+}
+#total {
+    background-color: #81062d;
+    padding: 4px 2px;
+    border-radius: 20px;
+}
+#total::before {
+    content: 'total:';
+}
+button {
+    width: 100%;
+    height: 30px;
+    background-color: #a00da3;
+    color: white;
+    border-radius: 30px;
+    /* margin: 10px 0; */
+    border: none;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+button:hover {
+    letter-spacing: 2px;
+    /* transform: scale(1.1); */
+    background-color: #660767;
+}
+.btnsearch {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.btnsearch button {
+    width: 45%;
+}
+
+table{
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+}
+table th {
+   text-transform: uppercase;
+}
+th,td {
+    padding: 5px;
+}
+#daletAll {
+    margin: 20px 0;
+}
